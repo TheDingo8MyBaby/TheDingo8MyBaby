@@ -1,27 +1,27 @@
-<p align="center"><picture><source media="(max-width: 600px)" srcset="https://tonyjucha.com/github/gh-hero-m.svg"><img src="https://tonyjucha.com/github/gh-hero.svg" width="100%" alt="TheDingo8MyBaby: honeypot operator, NFC security researcher, THOTCON 0xD speaker"></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/gh-hero-m.svg"><img src="assets/gh-hero.svg" width="100%" alt="TheDingo8MyBaby: honeypot operator, NFC security researcher, THOTCON 0xD speaker"></picture></p>
 
 <p align="center">
-<a href="https://tonyjucha.com/honeypot/"><img src="https://tonyjucha.com/github/gh-btn-honeypot.svg" height="40" alt="Honeypot write-ups"></a>
-<a href="https://tonyjucha.com/tutorials/"><img src="https://tonyjucha.com/github/gh-btn-tutorials.svg" height="40" alt="Tutorials"></a>
-<a href="https://medium.com/@TheDingo8MyBaby"><img src="https://tonyjucha.com/github/gh-btn-medium.svg" height="40" alt="Medium"></a>
+<a href="https://tonyjucha.com/honeypot/"><img src="assets/gh-btn-honeypot.svg" height="40" alt="Honeypot write-ups"></a>
+<a href="https://tonyjucha.com/tutorials/"><img src="assets/gh-btn-tutorials.svg" height="40" alt="Tutorials"></a>
+<a href="https://medium.com/@TheDingo8MyBaby"><img src="assets/gh-btn-medium.svg" height="40" alt="Medium"></a>
 </p>
 
 I run an internet-facing honeypot and write up the malware and attackers it catches. I also research NFC and RFID cards, play CTFs and run a home lab.
 
-<a href="https://tonyjucha.com/honeypot/"><picture><source media="(max-width: 600px)" srcset="https://tonyjucha.com/github/gh-card-m.svg"><img src="https://tonyjucha.com/github/gh-card.svg" width="100%" alt="Honeypot statistics for the last 30 days"></picture></a>
+<a href="https://tonyjucha.com/honeypot/"><picture><source media="(max-width: 600px)" srcset="assets/gh-card-m.svg"><img src="assets/gh-card.svg" width="100%" alt="Honeypot statistics for the last 30 days"></picture></a>
 
 ### Fresh from the honeypot
 
-- [Who's scanning for AI agent servers?](https://tonyjucha.com/honeypot/mcp-census-scanners.html) A month of probes, and every one was a census.
-- [A 2018 Android crypto-mining worm is still spreading](https://tonyjucha.com/honeypot/trinity-adb-worm.html), and it tried my honeypot.
-- [Prometei bots name the infected PC that sent them](https://tonyjucha.com/honeypot/prometei-config-trailer.html), and one YARA rule catches every copy.
+- [Who's scanning for AI agent servers? A month of /mcp probes, and every one was a census](https://tonyjucha.com/honeypot/mcp-census-scanners.html)
+- [A 2018 Android crypto-mining worm is still spreading over ADB, and it just tried my honeypot](https://tonyjucha.com/honeypot/trinity-adb-worm.html)
+- [Prometei bots carry a note naming the infected PC that sent them, and one YARA rule catches every copy](https://tonyjucha.com/honeypot/prometei-config-trailer.html)
 
 ### Research
 
 - [**ForeFree**](https://github.com/TheDingo8MyBaby/ForeFree_Putting-the-Tee-in-Vulnerability): breaking a driving range's NFC cards. Presented at THOTCON 0xD, with a [whitepaper](https://zenodo.org/records/13840834).
 - [**Fare Enough**](https://github.com/TheDingo8MyBaby/FareEnough_The-Price-of-Oversight): how a transit system's NFC tickets could be abused.
 
-<picture><source media="(max-width: 600px)" srcset="https://tonyjucha.com/github/gh-skills-m.svg"><img src="https://tonyjucha.com/github/gh-skills.svg" width="100%" alt="Skills: honeypots, detection, identity, hardware hacking, home lab, code"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/gh-skills-m.svg"><img src="assets/gh-skills.svg" width="100%" alt="Skills: honeypots, detection, identity, hardware hacking, home lab, code"></picture>
 
 ### Contributions
 
