@@ -10,6 +10,8 @@ I run an internet-facing honeypot and write up the malware and attackers it catc
 
 <a href="https://tonyjucha.com/honeypot/"><picture><source media="(max-width: 600px)" srcset="assets/gh-card-m.svg"><img src="assets/gh-card.svg" width="100%" alt="Honeypot statistics for the last 30 days"></picture></a>
 
+<p align="center"><a href="https://www.abuseipdb.com/user/377283"><img src="https://www.abuseipdb.com/contributor/377283.svg?theme=dark" height="60" alt="AbuseIPDB Contributor Badge"></a></p>
+
 ### Fresh from the honeypot
 
 - [Who's scanning for AI agent servers? A month of /mcp probes, and every one was a census](https://tonyjucha.com/honeypot/mcp-census-scanners.html)
