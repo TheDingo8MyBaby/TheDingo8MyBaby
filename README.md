@@ -26,7 +26,7 @@ I run an internet-facing honeypot and write up the malware and attackers it catc
 ### Contributions
 
 - [**Wizarr**](https://github.com/wizarrrr/wizarr/pull/1545): fixed Kavita accounts not being created for mixed Plex invites. Released in v2026.12.2.
-- [**Bazarr**](https://github.com/morpheus65535/bazarr/pull/3842): fixed the Subsarr provider finding nothing, or the wrong episode. In review.
+- [**Bazarr**](https://github.com/morpheus65535/bazarr/pull/3842): fixed the Subsarr provider finding nothing, or the wrong episode. Merged.
 - [**Storyrr**](https://github.com/Storyrr/storyrr): found two bugs in book requests, [the wrong book being imported](https://github.com/Storyrr/storyrr/issues/18) and [requests getting stuck](https://github.com/Storyrr/storyrr/issues/17). Both fixed.
 - [**Phishing.Database**](https://github.com/Phishing-Database/phishing/pull/1156): added a phishing domain to the blocklist.
 - [**flipper-zero-tonies**](https://github.com/nortakales/flipper-zero-tonies/pull/76) and [**arcraiders-data**](https://github.com/RaidTheory/arcraiders-data/pull/221): added and corrected data.
