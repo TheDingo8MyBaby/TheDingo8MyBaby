@@ -14,9 +14,9 @@ I run an internet-facing honeypot and write up the malware and attackers it catc
 
 ### Fresh from the honeypot
 
+- [A Yule list for Redis: 60 folders a scanner asked to write to, and a rogue-server exploit that retried seven times](https://tonyjucha.com/honeypot/redis-wish-list.html)
 - [Who's scanning for AI agent servers? A month of /mcp probes, and every one was a census](https://tonyjucha.com/honeypot/mcp-census-scanners.html)
 - [A 2018 Android crypto-mining worm is still spreading over ADB, and it just tried my honeypot](https://tonyjucha.com/honeypot/trinity-adb-worm.html)
-- [Prometei bots carry a note naming the infected PC that sent them, and one YARA rule catches every copy](https://tonyjucha.com/honeypot/prometei-config-trailer.html)
 
 ### Research
 
